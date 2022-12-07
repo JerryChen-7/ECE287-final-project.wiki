@@ -1,4 +1,3 @@
-------
 ### Welcome to the ECE287 Final Project wiki!
 This project was created by Jerry Chen and Brad Gartner.
 
