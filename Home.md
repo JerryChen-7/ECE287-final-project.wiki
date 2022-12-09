@@ -1,5 +1,5 @@
 ### Welcome to the ECE287 Final Project wiki!
-This project was created by Jerry Chen and Brad Gartner.
+Created by Jerry Chen and Brad Gartner.
 
 Made for the Altera DE2-115 FPGA and compiled using Intel Quartus Prime 19.1
 
