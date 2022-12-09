@@ -5,6 +5,10 @@ Made for the Altera DE2-115 FPGA and compiled using Intel Quartus Prime 19.1
 
 ------
 
+## Video Demonstration
+
+https://youtu.be/7CF0-W-G9Xw
+
 ## Game Description
 
 Pong is a multiplayer arcade game where two players attempt to score on each other by getting the ball past the opponent’s paddle into their goal. To play the game on the DE2-115 FPGA board, player one, which is the red paddle, uses the button labeled KEY[3] to move the paddle up and the button KEY[2] to move the paddle down. Player two, which is the blue paddle, uses the button labeled KEY[1] to move the paddle up and KEY[0] to move the paddle down. After the ball makes contact with the paddle, the ball is sent back to the opposing player. The goal of the game is to score five points. If the ball goes behind the paddle and hits the wall, the scoring player is given a point that is displayed on the seven-segment display. A winner is notified when the player scores five points and their color fills the screen (red or blue). The user can easily pause the game by flipping the switch SW7 on the FPGA board.
@@ -22,4 +26,8 @@ To design this game on an FPGA board, the first step is to design a VGA (Video G
 
 The project describes an example of one of the many uses an FPGA has and how algorithms learned from ECE 287 can be applied to Verilog. Designing a video game on an FPGA requires various components such as a VGA for display, seven-segment displays for keeping track of scores, and developing finite state machines in Verilog to control the game. When creating an FSM for a game, a state needs to be made for every possible change and outcome. Once those steps are completed, Quartus is used to assign pins on the FPGA board so chosen buttons, switches, and seven-segment displays can be used to utilize the game.
 
+## Citations
 
+VGA Module used in the project is from: https://github.com/Navash914/Verilog-HDL/blob/master/Lab7/vga_adapter.v
+
+Parts of code for display: https://github.com/ChrisLalloMiami
