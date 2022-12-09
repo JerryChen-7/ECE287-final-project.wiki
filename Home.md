@@ -13,6 +13,8 @@ To design this game on an FPGA board, the first step is to design a VGA (Video G
 
 ## Description of FSM
 ![Screenshot_20221207_055930](https://user-images.githubusercontent.com/117999351/206315465-d7bd060c-79b8-4020-a6d3-f2ba9fdefd6a.png)
+![Screenshot_20221209_033713](https://user-images.githubusercontent.com/117999351/206791959-28b5bc07-e12c-495a-bd32-df52bc90043e.png)
+
 
 ## Conclusion
 
